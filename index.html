@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BudgetTune — Keeping Things Safe and Simple</title>
+  <meta name="description" content="100% offline, AES-256 encrypted personal and family budget optimizer for Android. Zero bank logins, zero INTERNET permission, built for financial fitness." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="i18n.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="BudgetTune logo" />
+        <span>BudgetTune</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#preview" data-i18n="nav_preview">Preview</a>
+        <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#videos" data-i18n="nav_demos">Demos</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="en">EN</option>
+          <option value="ro">RO</option>
+          <option value="de">DE</option>
+          <option value="fr">FR</option>
+          <option value="es">ES</option>
+          <option value="it">IT</option>
+        </select>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <img class="hero-logo" src="assets/logo.png" alt="BudgetTune Logo" />
+      <h1>BudgetTune</h1>
+      <p class="hero-tagline" data-i18n="hero_tagline">Keeping things safe and simple.</p>
+      <p class="hero-sub" data-i18n="hero_sub">
+        A 100% offline personal &amp; family budget optimizer for Android. Import your bank PDF, CSV, or Excel statements with zero bank logins, zero cloud accounts, and an AES-256 encrypted local vault.
+      </p>
+      <div class="pills">
+        <span class="pill" data-i18n="pill_net">0 Internet Permissions</span>
+        <span class="pill" data-i18n="pill_aes">AES-256 Encrypted Vault</span>
+        <span class="pill" data-i18n="pill_files">PDF • CSV • Excel</span>
+        <span class="pill" data-i18n="pill_langs">6 Languages (EN/RO/DE/FR/ES/IT)</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#videos" data-i18n="cta_demos">Watch Demos</a>
+        <a class="btn btn-secondary" href="privacy.html" data-i18n="cta_privacy">Read Privacy Promise</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="preview">
+    <div class="container">
+      <h2 class="section-title" data-i18n="preview_title">See BudgetTune in Action</h2>
+      <p class="section-sub" data-i18n="preview_sub">
+        Start with a clean, encrypted vault and turn raw bank statements into clear household cash flow in seconds.
+      </p>
+      <div class="shots-grid">
+        <div class="shot-card">
+          <img src="assets/app-before-import.png" alt="BudgetTune before importing a statement" />
+          <h3 data-i18n="shot_before_title">Before Import</h3>
+          <p data-i18n="shot_before_desc">Zero setup friction — import a statement, log cash expenses, or restore an encrypted .btvault backup.</p>
+        </div>
+        <div class="shot-card">
+          <img src="assets/app-after-mock-import.png" alt="BudgetTune Overview after importing mock bank statements" />
+          <h3 data-i18n="shot_after_title">After Import (Synthetic Demo Data)</h3>
+          <p data-i18n="shot_after_desc">True Net Cash Flow, savings rate, period-over-period pulse, and your Estimated Monthly Budget at a glance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <h2 class="section-title" data-i18n="features_title">Built for Clarity &amp; Financial Fitness</h2>
+      <p class="section-sub" data-i18n="features_sub">
+        Everything you need to understand where your money actually goes — without handing your banking credentials to anyone.
+      </p>
+      <div class="features-grid">
+        <article class="card">
+          <h3 data-i18n="f1_title">True Cash-Flow Accounting</h3>
+          <p data-i18n="f1_desc">Automatically separates real earned income and true spending from own-account transfers, Revolut top-ups, credit card repayments, refunds, and hidden bank fees.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="f2_title">Multi-Bank PDF, CSV &amp; Excel</h3>
+          <p data-i18n="f2_desc">Share statements directly from Gmail or Outlook, scan a folder offline, or unlock password-protected PDFs. One unified parser recipe per bank.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="f3_title">Estimated Monthly Budget</h3>
+          <p data-i18n="f3_desc">Groups spending into clear household buckets (Housing, Food, Transport, Health, Lifestyle) and combines bank imports with cash &amp; recurring expenses.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="f4_title">Privacy-First PDF Reports</h3>
+          <p data-i18n="f4_desc">Generate multi-page graphical A4 reports offline with 1-tap redaction presets — Exact, Rounded (~4.2k), No Merchants, or Share-Safe % Only.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="f5_title">Portable Encrypted Backups</h3>
+          <p data-i18n="f5_desc">Move your entire vault to a new phone via a zero-knowledge AES-256-GCM .btvault file saved to Google Drive, USB, or local storage.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="f6_title">6 Languages, Switch Anytime</h3>
+          <p data-i18n="f6_desc">Full support for English, Română, Deutsch, Français, Español, and Italiano — with an instant in-app language picker in Vault settings.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" class="video-section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="demos_title">Video Walkthroughs (Simple &amp; Advanced)</h2>
+      <p class="section-sub" data-i18n="demos_sub">
+        Short YouTube demos recorded with 100% synthetic data. Subtitles automatically follow your selected language.
+      </p>
+
+      <!-- Once uploaded to YouTube, replace any .video-frame placeholder with:
+           <iframe data-yt-id="YOUR_YOUTUBE_ID" title="BudgetTune Demo" allowfullscreen></iframe>
+           i18n.js will automatically load captions in the visitor's selected language (EN/RO/DE/FR/ES/IT)! -->
+
+      <h3 class="group-heading" data-i18n="demos_simple_heading">Simple Flows — Everyday Essentials</h3>
+      <div class="video-grid">
+        <div class="video-card">
+          <div class="video-frame">
+            <div class="play-badge">▶</div>
+            <strong data-i18n="demo_coming_soon">Ready for YouTube upload</strong>
+            <small data-i18n="demo_cc_note">Includes EN / RO / DE / FR / ES / IT subtitles</small>
+          </div>
+          <div class="video-meta">
+            <h3 data-i18n="v1_title">1. First Statement Import &amp; Instant True Cash Flow</h3>
+            <p data-i18n="v1_desc">From empty vault to live cash flow, savings rate, and categorized spending in 30 seconds.</p>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div class="video-frame">
+            <div class="play-badge">▶</div>
+            <strong data-i18n="demo_coming_soon">Ready for YouTube upload</strong>
+            <small data-i18n="demo_cc_note">Includes EN / RO / DE / FR / ES / IT subtitles</small>
+          </div>
+          <div class="video-meta">
+            <h3 data-i18n="v2_title">2. Smart Overview, Periods &amp; Cash / Recurring Budget</h3>
+            <p data-i18n="v2_desc">Step across months and yearly charts, expand Estimated Monthly Budget buckets, and log cash expenses.</p>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div class="video-frame">
+            <div class="play-badge">▶</div>
+            <strong data-i18n="demo_coming_soon">Ready for YouTube upload</strong>
+            <small data-i18n="demo_cc_note">Includes EN / RO / DE / FR / ES / IT subtitles</small>
+          </div>
+          <div class="video-meta">
+            <h3 data-i18n="v3_title">3. Quick Find, Search &amp; 1-Tap Recategorization</h3>
+            <p data-i18n="v3_desc">Jump anywhere with Quick Find, filter merchants, and teach reusable local category rules.</p>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="group-heading" data-i18n="demos_advanced_heading">Advanced Flows — Privacy &amp; Power Tools</h3>
+      <div class="video-grid">
+        <div class="video-card">
+          <div class="video-frame">
+            <div class="play-badge">▶</div>
+            <strong data-i18n="demo_coming_soon">Ready for YouTube upload</strong>
+            <small data-i18n="demo_cc_note">Includes EN / RO / DE / FR / ES / IT subtitles</small>
+          </div>
+          <div class="video-meta">
+            <h3 data-i18n="v4_title">4. Own &amp; Family Transfers (Zero Double-Counting)</h3>
+            <p data-i18n="v4_desc">Mark Revolut top-ups, own cards, and family transfers as Intra-Group so True Spend stays honest.</p>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div class="video-frame">
+            <div class="play-badge">▶</div>
+            <strong data-i18n="demo_coming_soon">Ready for YouTube upload</strong>
+            <small data-i18n="demo_cc_note">Includes EN / RO / DE / FR / ES / IT subtitles</small>
+          </div>
+          <div class="video-meta">
+            <h3 data-i18n="v5_title">5. Privacy-First Graphical PDF Report &amp; Redaction</h3>
+            <p data-i18n="v5_desc">Preview offline A4 vector reports and switch between Exact, Rounded, No Merchants, and % Only.</p>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div class="video-frame">
+            <div class="play-badge">▶</div>
+            <strong data-i18n="demo_coming_soon">Ready for YouTube upload</strong>
+            <small data-i18n="demo_cc_note">Includes EN / RO / DE / FR / ES / IT subtitles</small>
+          </div>
+          <div class="video-meta">
+            <h3 data-i18n="v6_title">6. Encrypted .btvault Backup, Bank Recipes &amp; 6 Languages</h3>
+            <p data-i18n="v6_desc">Export zero-knowledge backups, share zero-PII bank recipe .zip files, and switch app languages.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="vision-box">
+        <h2 data-i18n="vision_title">By the People, For the People</h2>
+        <p data-i18n="vision_desc">
+          BudgetTune is built around mutual financial fitness — starting with zero-PII bank parser recipes you can inspect and share, and growing toward community-powered insights to help everyday households cut bills and strengthen their financial health together.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="index.html" data-i18n="footer_home">Home</a>
+        <a href="privacy.html" data-i18n="footer_privacy">Privacy Policy</a>
+        <a href="mailto:support@budgettune.app" data-i18n="footer_contact">Contact Support</a>
+      </div>
+      <p data-i18n="footer_copy">© 2026 Marian Golea (BudgetTune). Zero trackers on this website too.</p>
+    </div>
+  </footer>
+</body>
+</html>
