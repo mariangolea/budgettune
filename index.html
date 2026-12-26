@@ -19,6 +19,7 @@
       <nav class="nav-links">
         <a href="#preview" data-i18n="nav_preview">Preview</a>
         <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#status" data-i18n="nav_status">Status &amp; Pricing</a>
         <a href="#videos" data-i18n="nav_demos">Demos</a>
         <a href="privacy.html" data-i18n="nav_privacy">Privacy Policy</a>
         <select id="lang-select" class="lang-select" aria-label="Language">
@@ -110,91 +111,56 @@
     </div>
   </section>
 
+  <section id="status" class="status-section">
+    <div class="container">
+      <div class="status-pill-wrap">
+        <span class="status-badge" data-i18n="status_badge">Current Stage: Alpha — Beta Coming Soon</span>
+      </div>
+      <h2 class="section-title" data-i18n="status_title">Delivery Status &amp; Payment Philosophy</h2>
+      <p class="section-sub" data-i18n="status_sub">
+        BudgetTune is currently in active Alpha testing on Android, with public Beta right around the corner. Pricing stays simple, fair, and aligned with user privacy — never funded by selling your data.
+      </p>
+      <div class="pricing-grid">
+        <article class="card tier-card">
+          <span class="tier-tag" data-i18n="tier_free_tag">Try with your family</span>
+          <h3 data-i18n="tier_free_title">Free Tier</h3>
+          <p data-i18n="tier_free_desc">Full offline AES-256 vault with up to 200 imported transactions across up to 5 banks, plus unlimited manual and recurring cash entries.</p>
+        </article>
+        <article class="card tier-card tier-card--featured">
+          <span class="tier-tag tier-tag--featured" data-i18n="tier_parser_tag">Low yearly subscription</span>
+          <h3 data-i18n="tier_parser_title">Parser Pro</h3>
+          <p data-i18n="tier_parser_desc">A low, transparent yearly subscription unlocking unlimited bank statement imports and transactions across all banks and formats — zero ads, zero tracking.</p>
+        </article>
+        <article class="card tier-card">
+          <span class="tier-tag tier-tag--planned" data-i18n="tier_community_tag">Planned yearly tier bump</span>
+          <h3 data-i18n="tier_community_title">Community Bill Optimizer</h3>
+          <p data-i18n="tier_community_desc">A planned modest yearly subscription tier bump as opt-in, privacy-preserving community bill benchmarks and payment optimizations roll out in future stages.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section id="videos" class="video-section">
     <div class="container">
-      <h2 class="section-title" data-i18n="demos_title">Video Walkthroughs (Simple &amp; Advanced)</h2>
+      <h2 class="section-title" data-i18n="demos_title">YouTube Shorts Walkthroughs</h2>
       <p class="section-sub" data-i18n="demos_sub">
-        Short YouTube demos recorded with 100% synthetic data. Subtitles automatically follow your selected language.
+        Watch our live YouTube Shorts recorded with 100% synthetic data. Subtitles automatically follow your selected language.
       </p>
 
-      <!-- Once uploaded to YouTube, replace any .video-frame placeholder with:
-           <iframe data-yt-id="YOUR_YOUTUBE_ID" title="BudgetTune Demo" allowfullscreen></iframe>
-           i18n.js will automatically load captions in the visitor's selected language (EN/RO/DE/FR/ES/IT)! -->
+      <!-- Add additional published Shorts as .short-card items inside .shorts-grid.
+           i18n.js automatically syncs captions on every iframe[data-yt-id] (EN/RO/DE/FR/ES/IT). -->
 
-      <h3 class="group-heading" data-i18n="demos_simple_heading">Simple Flows — Everyday Essentials</h3>
-      <div class="video-grid">
-        <div class="video-card">
-          <div class="video-frame">
-            <iframe data-yt-id="_tWW3s3XWeg" src="https://www.youtube-nocookie.com/embed/_tWW3s3XWeg?cc_load_policy=1&cc_lang_pref=en&hl=en&rel=0" title="BudgetTune — First Statement Import &amp; Instant True Cash Flow" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <div class="shorts-grid">
+        <article class="video-card short-card">
+          <div class="short-frame">
+            <iframe data-yt-id="_tWW3s3XWeg" src="https://www.youtube-nocookie.com/embed/_tWW3s3XWeg?cc_load_policy=1&amp;cc_lang_pref=en&amp;hl=en&amp;rel=0" title="BudgetTune — First Statement Import &amp; Instant True Cash Flow" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           </div>
           <div class="video-meta">
-            <h3 data-i18n="v1_title">1. First Statement Import &amp; Instant True Cash Flow</h3>
+            <h3 data-i18n="v1_title">First Statement Import &amp; Instant True Cash Flow</h3>
             <p data-i18n="v1_desc">From empty vault to live cash flow, savings rate, and categorized spending in 30 seconds.</p>
+            <a class="short-link" href="https://youtube.com/shorts/_tWW3s3XWeg" target="_blank" rel="noopener noreferrer" data-i18n="v1_watch_short">Watch on YouTube Shorts ↗</a>
           </div>
-        </div>
-
-        <div class="video-card">
-          <div class="video-frame">
-            <div class="play-badge">▶</div>
-            <strong data-i18n="demo_coming_soon">Ready for YouTube upload</strong>
-            <small data-i18n="demo_cc_note">Includes EN / RO / DE / FR / ES / IT subtitles</small>
-          </div>
-          <div class="video-meta">
-            <h3 data-i18n="v2_title">2. Smart Overview, Periods &amp; Cash / Recurring Budget</h3>
-            <p data-i18n="v2_desc">Step across months and yearly charts, expand Estimated Monthly Budget buckets, and log cash expenses.</p>
-          </div>
-        </div>
-
-        <div class="video-card">
-          <div class="video-frame">
-            <div class="play-badge">▶</div>
-            <strong data-i18n="demo_coming_soon">Ready for YouTube upload</strong>
-            <small data-i18n="demo_cc_note">Includes EN / RO / DE / FR / ES / IT subtitles</small>
-          </div>
-          <div class="video-meta">
-            <h3 data-i18n="v3_title">3. Quick Find, Search &amp; 1-Tap Recategorization</h3>
-            <p data-i18n="v3_desc">Jump anywhere with Quick Find, filter merchants, and teach reusable local category rules.</p>
-          </div>
-        </div>
-      </div>
-
-      <h3 class="group-heading" data-i18n="demos_advanced_heading">Advanced Flows — Privacy &amp; Power Tools</h3>
-      <div class="video-grid">
-        <div class="video-card">
-          <div class="video-frame">
-            <div class="play-badge">▶</div>
-            <strong data-i18n="demo_coming_soon">Ready for YouTube upload</strong>
-            <small data-i18n="demo_cc_note">Includes EN / RO / DE / FR / ES / IT subtitles</small>
-          </div>
-          <div class="video-meta">
-            <h3 data-i18n="v4_title">4. Own &amp; Family Transfers (Zero Double-Counting)</h3>
-            <p data-i18n="v4_desc">Mark Revolut top-ups, own cards, and family transfers as Intra-Group so True Spend stays honest.</p>
-          </div>
-        </div>
-
-        <div class="video-card">
-          <div class="video-frame">
-            <div class="play-badge">▶</div>
-            <strong data-i18n="demo_coming_soon">Ready for YouTube upload</strong>
-            <small data-i18n="demo_cc_note">Includes EN / RO / DE / FR / ES / IT subtitles</small>
-          </div>
-          <div class="video-meta">
-            <h3 data-i18n="v5_title">5. Privacy-First Graphical PDF Report &amp; Redaction</h3>
-            <p data-i18n="v5_desc">Preview offline A4 vector reports and switch between Exact, Rounded, No Merchants, and % Only.</p>
-          </div>
-        </div>
-
-        <div class="video-card">
-          <div class="video-frame">
-            <div class="play-badge">▶</div>
-            <strong data-i18n="demo_coming_soon">Ready for YouTube upload</strong>
-            <small data-i18n="demo_cc_note">Includes EN / RO / DE / FR / ES / IT subtitles</small>
-          </div>
-          <div class="video-meta">
-            <h3 data-i18n="v6_title">6. Encrypted .btvault Backup, Bank Recipes &amp; 6 Languages</h3>
-            <p data-i18n="v6_desc">Export zero-knowledge backups, share zero-PII bank recipe .zip files, and switch app languages.</p>
-          </div>
-        </div>
+        </article>
       </div>
     </div>
   </section>
@@ -202,9 +168,9 @@
   <section>
     <div class="container">
       <div class="vision-box">
-        <h2 data-i18n="vision_title">By the People, For the People</h2>
+        <h2 data-i18n="vision_title">Community-Based Financial Cleanup, Fitness &amp; Intel</h2>
         <p data-i18n="vision_desc">
-          BudgetTune is built around mutual financial fitness — starting with zero-PII bank parser recipes you can inspect and share, and growing toward community-powered insights to help everyday households cut bills and strengthen their financial health together.
+          Turn cluttered bank statements into clear household cash flow, build lasting financial fitness, and benefit from shared, privacy-safe community intel — from inspectable zero-PII bank parser recipes today to collective bill and payment optimization ahead.
         </p>
       </div>
     </div>
@@ -215,7 +181,7 @@
       <div class="footer-links">
         <a href="index.html" data-i18n="footer_home">Home</a>
         <a href="privacy.html" data-i18n="footer_privacy">Privacy Policy</a>
-        <a href="mailto:support@budgettune.app" data-i18n="footer_contact">Contact Support</a>
+        <a href="mailto:budgettune@gmail.com" data-i18n="footer_contact">Contact Developer: budgettune@gmail.com</a>
       </div>
       <p data-i18n="footer_copy">© 2026 Marian Golea (BudgetTune). Zero trackers on this website too.</p>
     </div>

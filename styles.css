@@ -58,7 +58,9 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 66px;
+  min-height: 66px;
+  gap: 16px;
+  padding: 10px 0;
 }
 
 .brand {
@@ -112,14 +114,6 @@ a:hover {
 .lang-select option {
   background: var(--emerald-dark);
   color: #ffffff;
-}
-
-.group-heading {
-  margin: 34px 0 18px;
-  font-size: 1.2rem;
-  color: var(--emerald-dark);
-  border-left: 4px solid var(--gold);
-  padding-left: 12px;
 }
 
 /* Hero */
@@ -294,16 +288,85 @@ section {
   font-size: 0.95rem;
 }
 
-/* Video section */
+/* Delivery status & payment philosophy */
+.status-section {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.status-pill-wrap {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--emerald-dark);
+  color: var(--gold);
+  border: 1px solid rgba(244, 201, 93, 0.45);
+  border-radius: 999px;
+  padding: 7px 16px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.tier-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 26px 24px;
+}
+
+.tier-card--featured {
+  border-color: var(--emerald-mid);
+  background: linear-gradient(180deg, #ffffff 0%, #f1faf6 100%);
+  box-shadow: 0 14px 36px rgba(21, 122, 110, 0.14);
+}
+
+.tier-tag {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--surface-tint);
+  color: var(--emerald-dark);
+  border: 1px solid var(--border);
+}
+
+.tier-tag--featured {
+  background: var(--emerald-dark);
+  color: var(--gold);
+  border-color: var(--emerald-dark);
+}
+
+.tier-tag--planned {
+  background: #fdf6df;
+  color: #6b4e00;
+  border-color: #ecd07b;
+}
+
+/* Video section (YouTube Shorts) */
 .video-section {
   background: var(--surface-tint);
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
 
-.video-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+.shorts-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 24px;
 }
 
@@ -315,20 +378,18 @@ section {
   box-shadow: var(--shadow);
 }
 
-.video-frame {
-  position: relative;
-  aspect-ratio: 16 / 9;
-  background: linear-gradient(135deg, var(--emerald-dark), var(--emerald-mid));
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  color: #ffffff;
-  padding: 20px;
-  text-align: center;
+.short-card {
+  width: 100%;
+  max-width: 340px;
 }
 
-.video-frame iframe {
+.short-frame {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  background: linear-gradient(135deg, var(--emerald-dark), var(--emerald-mid));
+}
+
+.short-frame iframe {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -336,32 +397,33 @@ section {
   border: 0;
 }
 
-.play-badge {
-  width: 54px;
-  height: 54px;
-  border-radius: 999px;
-  background: var(--gold);
-  color: var(--emerald-dark);
-  display: grid;
-  place-items: center;
-  font-size: 1.35rem;
-  font-weight: 700;
-  margin-bottom: 10px;
-}
-
 .video-meta {
-  padding: 16px 20px;
+  padding: 18px 20px 20px;
 }
 
 .video-meta h3 {
   margin: 0 0 6px;
   font-size: 1.02rem;
+  color: var(--emerald-dark);
 }
 
 .video-meta p {
   margin: 0;
   color: var(--text-muted);
   font-size: 0.9rem;
+}
+
+.short-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--emerald-mid);
+}
+
+.short-link:hover {
+  color: var(--emerald-dark);
 }
 
 /* Vision banner */
@@ -433,8 +495,17 @@ footer {
 }
 
 @media (max-width: 640px) {
+  .nav-inner {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
   .nav-links {
-    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 14px;
+  }
+  .nav-links a {
+    font-size: 0.88rem;
   }
   .prose {
     padding: 24px 20px;
