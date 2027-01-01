@@ -1,19 +1,35 @@
 WEBVTT
 
 00:00:00.000 --> 00:00:02.100
-Băncile trimit extrasele ca PDF-uri cu parolă — adesea ultimele 6 cifre din CNP/actul de identitate (explicate în email).
+Băncile trimit extrasele ca PDF-uri cu
+parolă — adesea ultimele 6 cifre din
+CNP/actul de identitate (explicate în
+email).
 
 00:00:02.200 --> 00:00:07.200
-Apasă atașamentul PDF și deschide-l direct în BudgetTune ('Just once' — resetabil oricând din Seif).
+Apasă atașamentul PDF și deschide-l
+direct în BudgetTune ('Just once' —
+resetabil oricând din Seif).
 
 00:00:07.300 --> 00:00:34.100
-Deblochează PDF-ul offline și bifează 'Remember password' pentru a-l salva în seiful AES-256 pentru luna viitoare.
+Deblochează PDF-ul offline și bifează
+'Remember password' pentru a-l salva
+în seiful AES-256 pentru luna
+viitoare.
 
 00:00:34.300 --> 00:00:40.900
-BudgetTune detectează local banca și tipul contului — verifică rândurile sau folosește Edit Columns / Ignore dacă se schimbă formatul.
+BudgetTune detectează local banca și
+tipul contului — verifică rândurile
+sau folosește Edit Columns / Ignore
+dacă se schimbă formatul.
 
 00:00:41.100 --> 00:01:13.100
-Apasă un comerciant necategorizat (FreshMart Groceries) ca să clasifici toate rândurile odată, să salvezi regula și să apeși Apply Import.
+Apasă un comerciant necategorizat
+(FreshMart Groceries) ca să clasifici
+toate rândurile odată, să salvezi
+regula și să apeși Apply Import.
 
 00:01:13.300 --> 00:01:17.800
-Flux real de numerar, grafic lunar și cheltuieli pe categorii — 100% offline, fără parole bancare.
+Flux real de numerar, grafic lunar și
+cheltuieli pe categorii — 100%
+offline, fără parole bancare.
