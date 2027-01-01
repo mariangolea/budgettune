@@ -142,73 +142,121 @@
 
   <section id="videos" class="video-section">
     <div class="container">
-      <h2 class="section-title" data-i18n="demos_title">YouTube Shorts Walkthroughs</h2>
+      <h2 class="section-title" data-i18n="demos_title">Walkthrough Demos</h2>
       <p class="section-sub" data-i18n="demos_sub">
-        Watch our live YouTube Shorts recorded with 100% synthetic data. Subtitles automatically follow your selected language.
+        Watch our live walkthroughs recorded with 100% synthetic data — native HTML5 video with zero third-party trackers. Subtitles automatically follow your selected language.
       </p>
 
-      <!-- Add additional published Shorts as .short-card items inside .shorts-grid.
-           i18n.js automatically syncs captions on every iframe[data-yt-id] (EN/RO/DE/FR/ES/IT). -->
+      <!-- Add additional published demos as .short-card items inside .shorts-grid.
+           i18n.js automatically syncs WebVTT subtitles on every video[data-demo-slug] (EN/RO/DE/FR/ES/IT). -->
 
-      <div class="shorts-grid">
+      <div class="shorts-grid" data-demo-base-url="https://github.com/mariangolea/budgettune/releases/download/demos-v0.1.0-alpha.10">
         <article class="video-card short-card" data-demo-slug="01_first_import">
           <div class="short-frame">
-            <iframe data-yt-id="_tWW3s3XWeg" src="https://www.youtube-nocookie.com/embed/_tWW3s3XWeg?cc_load_policy=1&amp;cc_lang_pref=en&amp;hl=en&amp;rel=0" title="BudgetTune — Any Bank PDF, CSV or Excel — First Import" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <video class="demo-video" data-demo-slug="01_first_import" controls playsinline preload="metadata" poster="assets/app-before-import.png">
+              <source src="https://github.com/mariangolea/budgettune/releases/download/demos-v0.1.0-alpha.10/01_first_import.mp4" type="video/mp4" />
+              <track kind="subtitles" srclang="en" label="English" src="subtitles/01_first_import.en.vtt" default />
+              <track kind="subtitles" srclang="ro" label="Română" src="subtitles/01_first_import.ro.vtt" />
+              <track kind="subtitles" srclang="de" label="Deutsch" src="subtitles/01_first_import.de.vtt" />
+              <track kind="subtitles" srclang="fr" label="Français" src="subtitles/01_first_import.fr.vtt" />
+              <track kind="subtitles" srclang="es" label="Español" src="subtitles/01_first_import.es.vtt" />
+              <track kind="subtitles" srclang="it" label="Italiano" src="subtitles/01_first_import.it.vtt" />
+            </video>
           </div>
           <div class="video-meta">
             <h3 data-i18n="v1_title">First Statement Import &amp; Instant True Cash Flow</h3>
             <p data-i18n="v1_desc">Unlock password-protected bank PDFs offline, categorize merchants once, and see live true cash flow in seconds.</p>
-            <a class="short-link" href="https://youtube.com/shorts/_tWW3s3XWeg" target="_blank" rel="noopener noreferrer" data-i18n="v1_watch_short">Watch on YouTube Shorts ↗</a>
+            <a class="short-link" href="https://github.com/mariangolea/budgettune/releases/download/demos-v0.1.0-alpha.10/01_first_import.mp4" target="_blank" rel="noopener noreferrer" data-i18n="v1_watch_short">Open MP4 ↗</a>
           </div>
         </article>
         <article class="video-card short-card" data-demo-slug="02_overview_budget">
           <div class="short-frame">
-            <iframe data-yt-id="T9PlORIvlxg" src="https://www.youtube-nocookie.com/embed/T9PlORIvlxg?cc_load_policy=1&amp;cc_lang_pref=en&amp;hl=en&amp;rel=0" title="BudgetTune — Next-Year Budget Prediction &amp; Customizable Overview" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <video class="demo-video" data-demo-slug="02_overview_budget" controls playsinline preload="metadata" poster="assets/app-after-mock-import.png">
+              <source src="https://github.com/mariangolea/budgettune/releases/download/demos-v0.1.0-alpha.10/02_overview_budget.mp4" type="video/mp4" />
+              <track kind="subtitles" srclang="en" label="English" src="subtitles/02_overview_budget.en.vtt" default />
+              <track kind="subtitles" srclang="ro" label="Română" src="subtitles/02_overview_budget.ro.vtt" />
+              <track kind="subtitles" srclang="de" label="Deutsch" src="subtitles/02_overview_budget.de.vtt" />
+              <track kind="subtitles" srclang="fr" label="Français" src="subtitles/02_overview_budget.fr.vtt" />
+              <track kind="subtitles" srclang="es" label="Español" src="subtitles/02_overview_budget.es.vtt" />
+              <track kind="subtitles" srclang="it" label="Italiano" src="subtitles/02_overview_budget.it.vtt" />
+            </video>
           </div>
           <div class="video-meta">
             <h3 data-i18n="v2_title">Next-Year Budget Prediction &amp; Customizable Overview</h3>
             <p data-i18n="v2_desc">Pin Prediction Tuner from Quick Find, forecast next year with real inflation &amp; quarterly/annual bills, and backtest against prior years.</p>
-            <a class="short-link" href="https://youtube.com/shorts/T9PlORIvlxg" target="_blank" rel="noopener noreferrer" data-i18n="v1_watch_short">Watch on YouTube Shorts ↗</a>
+            <a class="short-link" href="https://github.com/mariangolea/budgettune/releases/download/demos-v0.1.0-alpha.10/02_overview_budget.mp4" target="_blank" rel="noopener noreferrer" data-i18n="v1_watch_short">Open MP4 ↗</a>
           </div>
         </article>
         <article class="video-card short-card" data-demo-slug="03_quickfind_transactions">
           <div class="short-frame">
-            <iframe data-yt-id="0kktdxs7DYU" src="https://www.youtube-nocookie.com/embed/0kktdxs7DYU?cc_load_policy=1&amp;cc_lang_pref=en&amp;hl=en&amp;rel=0" title="BudgetTune — True Cash-Flow Accounting &amp; Smart Company Names" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <video class="demo-video" data-demo-slug="03_quickfind_transactions" controls playsinline preload="metadata" poster="assets/app-after-mock-import.png">
+              <source src="https://github.com/mariangolea/budgettune/releases/download/demos-v0.1.0-alpha.10/03_quickfind_transactions.mp4" type="video/mp4" />
+              <track kind="subtitles" srclang="en" label="English" src="subtitles/03_quickfind_transactions.en.vtt" default />
+              <track kind="subtitles" srclang="ro" label="Română" src="subtitles/03_quickfind_transactions.ro.vtt" />
+              <track kind="subtitles" srclang="de" label="Deutsch" src="subtitles/03_quickfind_transactions.de.vtt" />
+              <track kind="subtitles" srclang="fr" label="Français" src="subtitles/03_quickfind_transactions.fr.vtt" />
+              <track kind="subtitles" srclang="es" label="Español" src="subtitles/03_quickfind_transactions.es.vtt" />
+              <track kind="subtitles" srclang="it" label="Italiano" src="subtitles/03_quickfind_transactions.it.vtt" />
+            </video>
           </div>
           <div class="video-meta">
             <h3 data-i18n="v3_title">Quick Find, True Cash Flow &amp; Smart Company Names</h3>
             <p data-i18n="v3_desc">Answer "how much did I spend at Lidl?" in one search, recategorize in a tap, and strip messy POS codes offline.</p>
-            <a class="short-link" href="https://youtube.com/shorts/0kktdxs7DYU" target="_blank" rel="noopener noreferrer" data-i18n="v1_watch_short">Watch on YouTube Shorts ↗</a>
+            <a class="short-link" href="https://github.com/mariangolea/budgettune/releases/download/demos-v0.1.0-alpha.10/03_quickfind_transactions.mp4" target="_blank" rel="noopener noreferrer" data-i18n="v1_watch_short">Open MP4 ↗</a>
           </div>
         </article>
         <article class="video-card short-card" data-demo-slug="04_intra_group_transfers">
           <div class="short-frame">
-            <iframe data-yt-id="sUgAyVA-HGE" src="https://www.youtube-nocookie.com/embed/sUgAyVA-HGE?cc_load_policy=1&amp;cc_lang_pref=en&amp;hl=en&amp;rel=0" title="BudgetTune — Built for Real Families (Unity, Not Scorekeeping)" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <video class="demo-video" data-demo-slug="04_intra_group_transfers" controls playsinline preload="metadata" poster="assets/app-after-mock-import.png">
+              <source src="https://github.com/mariangolea/budgettune/releases/download/demos-v0.1.0-alpha.10/04_intra_group_transfers.mp4" type="video/mp4" />
+              <track kind="subtitles" srclang="en" label="English" src="subtitles/04_intra_group_transfers.en.vtt" default />
+              <track kind="subtitles" srclang="ro" label="Română" src="subtitles/04_intra_group_transfers.ro.vtt" />
+              <track kind="subtitles" srclang="de" label="Deutsch" src="subtitles/04_intra_group_transfers.de.vtt" />
+              <track kind="subtitles" srclang="fr" label="Français" src="subtitles/04_intra_group_transfers.fr.vtt" />
+              <track kind="subtitles" srclang="es" label="Español" src="subtitles/04_intra_group_transfers.es.vtt" />
+              <track kind="subtitles" srclang="it" label="Italiano" src="subtitles/04_intra_group_transfers.it.vtt" />
+            </video>
           </div>
           <div class="video-meta">
             <h3 data-i18n="v4_title">Built for Real Families (Unity, Not Scorekeeping)</h3>
             <p data-i18n="v4_desc">Auto-detect partner statements offline, 1-tap Adopt as family member to exclude internal transfers, and keep one unified Household view.</p>
-            <a class="short-link" href="https://youtube.com/shorts/sUgAyVA-HGE" target="_blank" rel="noopener noreferrer" data-i18n="v1_watch_short">Watch on YouTube Shorts ↗</a>
+            <a class="short-link" href="https://github.com/mariangolea/budgettune/releases/download/demos-v0.1.0-alpha.10/04_intra_group_transfers.mp4" target="_blank" rel="noopener noreferrer" data-i18n="v1_watch_short">Open MP4 ↗</a>
           </div>
         </article>
         <article class="video-card short-card" data-demo-slug="05_pdf_report_redaction">
           <div class="short-frame">
-            <iframe data-yt-id="APQOsvSWUms" src="https://www.youtube-nocookie.com/embed/APQOsvSWUms?cc_load_policy=1&amp;cc_lang_pref=en&amp;hl=en&amp;rel=0" title="BudgetTune — Yearly Report &amp; Privacy-Redacted PDF Export" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <video class="demo-video" data-demo-slug="05_pdf_report_redaction" controls playsinline preload="metadata" poster="assets/app-after-mock-import.png">
+              <source src="https://github.com/mariangolea/budgettune/releases/download/demos-v0.1.0-alpha.10/05_pdf_report_redaction.mp4" type="video/mp4" />
+              <track kind="subtitles" srclang="en" label="English" src="subtitles/05_pdf_report_redaction.en.vtt" default />
+              <track kind="subtitles" srclang="ro" label="Română" src="subtitles/05_pdf_report_redaction.ro.vtt" />
+              <track kind="subtitles" srclang="de" label="Deutsch" src="subtitles/05_pdf_report_redaction.de.vtt" />
+              <track kind="subtitles" srclang="fr" label="Français" src="subtitles/05_pdf_report_redaction.fr.vtt" />
+              <track kind="subtitles" srclang="es" label="Español" src="subtitles/05_pdf_report_redaction.es.vtt" />
+              <track kind="subtitles" srclang="it" label="Italiano" src="subtitles/05_pdf_report_redaction.it.vtt" />
+            </video>
           </div>
           <div class="video-meta">
             <h3 data-i18n="v5_title">Yearly Report &amp; Privacy-Redacted PDF Export</h3>
             <p data-i18n="v5_desc">Explore 12-month savings trends, preview a graphical A4 PDF offline with 1-tap privacy presets, and save straight to Downloads.</p>
-            <a class="short-link" href="https://youtube.com/shorts/APQOsvSWUms" target="_blank" rel="noopener noreferrer" data-i18n="v1_watch_short">Watch on YouTube Shorts ↗</a>
+            <a class="short-link" href="https://github.com/mariangolea/budgettune/releases/download/demos-v0.1.0-alpha.10/05_pdf_report_redaction.mp4" target="_blank" rel="noopener noreferrer" data-i18n="v1_watch_short">Open MP4 ↗</a>
           </div>
         </article>
         <article class="video-card short-card" data-demo-slug="06_vault_recipes_languages">
           <div class="short-frame">
-            <iframe data-yt-id="fajNzpgJbGQ" src="https://www.youtube-nocookie.com/embed/fajNzpgJbGQ?cc_load_policy=1&amp;cc_lang_pref=en&amp;hl=en&amp;rel=0" title="BudgetTune — 100% Offline Vault, 6 Languages &amp; €6/yr Pro" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <video class="demo-video" data-demo-slug="06_vault_recipes_languages" controls playsinline preload="metadata" poster="assets/app-after-mock-import.png">
+              <source src="https://github.com/mariangolea/budgettune/releases/download/demos-v0.1.0-alpha.10/06_vault_recipes_languages.mp4" type="video/mp4" />
+              <track kind="subtitles" srclang="en" label="English" src="subtitles/06_vault_recipes_languages.en.vtt" default />
+              <track kind="subtitles" srclang="ro" label="Română" src="subtitles/06_vault_recipes_languages.ro.vtt" />
+              <track kind="subtitles" srclang="de" label="Deutsch" src="subtitles/06_vault_recipes_languages.de.vtt" />
+              <track kind="subtitles" srclang="fr" label="Français" src="subtitles/06_vault_recipes_languages.fr.vtt" />
+              <track kind="subtitles" srclang="es" label="Español" src="subtitles/06_vault_recipes_languages.es.vtt" />
+              <track kind="subtitles" srclang="it" label="Italiano" src="subtitles/06_vault_recipes_languages.it.vtt" />
+            </video>
           </div>
           <div class="video-meta">
             <h3 data-i18n="v6_title">100% Offline Vault, 6 Languages &amp; €6/yr Pro</h3>
             <p data-i18n="v6_desc">AES-256 .btvault backups, zero-PII .btrecipe sharing, instant 6-language switcher, zero INTERNET proof, and cancel-anytime Pro.</p>
-            <a class="short-link" href="https://youtube.com/shorts/fajNzpgJbGQ" target="_blank" rel="noopener noreferrer" data-i18n="v1_watch_short">Watch on YouTube Shorts ↗</a>
+            <a class="short-link" href="https://github.com/mariangolea/budgettune/releases/download/demos-v0.1.0-alpha.10/06_vault_recipes_languages.mp4" target="_blank" rel="noopener noreferrer" data-i18n="v1_watch_short">Open MP4 ↗</a>
           </div>
         </article>
       </div>

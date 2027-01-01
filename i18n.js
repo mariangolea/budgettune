@@ -1,6 +1,6 @@
 /* BudgetTune Static Site i18n — EN / RO / DE / FR / ES / IT
- * Zero external dependencies, zero trackers. Also updates YouTube embeds
- * with cc_load_policy=1&cc_lang_pref=<lang>&hl=<lang> so subtitles match the visitor's language.
+ * Zero external dependencies, zero trackers. Syncs native HTML5 <video> WebVTT
+ * subtitle tracks (<track kind="subtitles" srclang="...">) with the visitor's language.
  */
 (function () {
   const SUPPORTED = ["en", "ro", "de", "fr", "es", "it"];
@@ -53,11 +53,11 @@
       tier_community_title: "Community Bill Optimizer",
       tier_community_tag: "Planned yearly tier bump",
       tier_community_desc: "A planned modest yearly subscription tier bump as opt-in, privacy-preserving community bill benchmarks and payment optimizations roll out in future stages.",
-      demos_title: "YouTube Shorts Walkthroughs",
-      demos_sub: "Watch our live YouTube Shorts recorded with 100% synthetic data. Subtitles automatically follow your selected language.",
+      demos_title: "Walkthrough Demos",
+      demos_sub: "Watch our live walkthroughs recorded with 100% synthetic data — native HTML5 video with zero third-party trackers. Subtitles automatically follow your selected language.",
       v1_title: "First Statement Import & Instant True Cash Flow",
       v1_desc: "Unlock password-protected bank PDFs offline, categorize merchants once, and see live true cash flow in seconds.",
-      v1_watch_short: "Watch on YouTube Shorts ↗",
+      v1_watch_short: "Open MP4 ↗",
       v2_title: "Next-Year Budget Prediction & Customizable Overview",
       v2_desc: "Pin Prediction Tuner from Quick Find, forecast next year with real inflation & quarterly/annual bills, and backtest against prior years.",
       v3_title: "Quick Find, True Cash Flow & Smart Company Names",
@@ -142,11 +142,11 @@
       tier_community_title: "Optimizare Facturi în Comunitate",
       tier_community_tag: "Upgrade anual planificat",
       tier_community_desc: "O creștere anuală modestă planificată pe măsură ce lansăm în etapele viitoare comparații anonime de facturi și optimizări de plăți bazate pe comunitate.",
-      demos_title: "Demo-uri YouTube Shorts",
-      demos_sub: "Urmărește YouTube Shorts-urile noastre înregistrate cu date 100% sintetice. Subtitrările se adaptează automat limbii alese.",
+      demos_title: "Demo-uri Video",
+      demos_sub: "Urmărește demo-urile noastre înregistrate cu date 100% sintetice — video HTML5 nativ fără trackere terțe. Subtitrările se adaptează automat limbii alese.",
       v1_title: "Primul Import și Flux de Numerar Instant",
       v1_desc: "Deblochează offline PDF-uri bancare cu parolă, clasifică comercianții o dată și vezi fluxul real de numerar în câteva secunde.",
-      v1_watch_short: "Vezi pe YouTube Shorts ↗",
+      v1_watch_short: "Deschide MP4 ↗",
       v2_title: "Predicție de Buget pe Anul Următor & Sumar Personalizabil",
       v2_desc: "Fixează Predictorul din Căutare Rapidă, estimează bugetul cu inflație reală și facturi trimestriale/anuale și rulează Backtest pe anii trecuți.",
       v3_title: "Căutare Rapidă, Flux Real & Nume Inteligente Companii",
@@ -231,11 +231,11 @@
       tier_community_title: "Community-Rechnungsoptimierer",
       tier_community_tag: "Geplantes Jahres-Upgrade",
       tier_community_desc: "Eine geplante moderate Anpassung des Jahresabos, sobald optionale, datenschutzfreundliche Community-Rechnungsvergleiche und Zahlungsoptimierungen starten.",
-      demos_title: "YouTube-Shorts-Demos",
-      demos_sub: "Sieh dir unsere echten YouTube Shorts mit 100 % synthetischen Daten an. Untertitel folgen automatisch deiner Sprache.",
+      demos_title: "Video-Demos",
+      demos_sub: "Sieh dir unsere Live-Demos mit 100 % synthetischen Daten an — natives HTML5-Video ohne Drittanbieter-Tracker. Untertitel folgen automatisch deiner Sprache.",
       v1_title: "Erster Auszug-Import & Sofort-Cashflow",
       v1_desc: "Entsperre passwortgeschützte Bank-PDFs offline, kategorisiere Händler einmalig und sieh deinen echten Cashflow in Sekunden.",
-      v1_watch_short: "Auf YouTube Shorts ansehen ↗",
+      v1_watch_short: "MP4 öffnen ↗",
       v2_title: "Nächstjahres-Budgetprognose & Anpassbare Übersicht",
       v2_desc: "Hefte den Prognose-Tuner aus der Schnellsuche an, plane mit realer Inflation & Quartals-/Jahreskosten und prüfe Vorjahre per Backtest.",
       v3_title: "Schnellsuche, Echter Cashflow & Smarte Firmennamen",
@@ -320,11 +320,11 @@
       tier_community_title: "Optimisation Collective des Factures",
       tier_community_tag: "Évolution annuelle prévue",
       tier_community_desc: "Une modeste évolution annuelle prévue lors du lancement des comparaisons de factures et optimisations de paiements communautaires, optionnelles et respectueuses de la vie privée.",
-      demos_title: "Démos YouTube Shorts",
-      demos_sub: "Découvrez nos YouTube Shorts enregistrés avec des données 100 % synthétiques. Les sous-titres suivent automatiquement votre langue.",
+      demos_title: "Démos Vidéo",
+      demos_sub: "Découvrez nos démonstrations enregistrées avec des données 100 % synthétiques — vidéo HTML5 native sans aucun traceur tiers. Les sous-titres suivent automatiquement votre langue.",
       v1_title: "Premier Import & Flux de Trésorerie Instantané",
       v1_desc: "Déverrouillez vos PDF bancaires hors ligne, catégorisez chaque marchand une fois et obtenez votre flux réel en quelques secondes.",
-      v1_watch_short: "Voir sur YouTube Shorts ↗",
+      v1_watch_short: "Ouvrir le MP4 ↗",
       v2_title: "Prévision Budgétaire N+1 & Accueil Personnalisable",
       v2_desc: "Épinglez la Prévision depuis Recherche Rapide, anticipez l'an prochain avec inflation et charges annuelles, et comparez via Backtest.",
       v3_title: "Recherche Rapide, Flux Réel & Noms d'Entreprises Intelligents",
@@ -409,11 +409,11 @@
       tier_community_title: "Optimizador Comunitario de Facturas",
       tier_community_tag: "Ampliación anual prevista",
       tier_community_desc: "Un modesto ajuste anual previsto a medida que lancemos comparativas comunitarias de facturas y optimizaciones de pagos opcionales y respetuosas con la privacidad.",
-      demos_title: "Demos en YouTube Shorts",
-      demos_sub: "Mira nuestros YouTube Shorts grabados con datos 100 % sintéticos. Los subtítulos siguen automáticamente tu idioma.",
+      demos_title: "Demos en Vídeo",
+      demos_sub: "Mira nuestras demos grabadas con datos 100 % sintéticos — vídeo HTML5 nativo sin rastreadores de terceros. Los subtítulos siguen automáticamente tu idioma.",
       v1_title: "Primer Importe y Flujo Real al Instante",
       v1_desc: "Desbloquea PDFs bancarios con contraseña sin conexión, clasifica comercios una vez y obtén tu flujo real en segundos.",
-      v1_watch_short: "Ver en YouTube Shorts ↗",
+      v1_watch_short: "Abrir MP4 ↗",
       v2_title: "Predicción Presupuestaria y Resumen Personalizable",
       v2_desc: "Fija el Predictor desde Búsqueda Rápida, proyecta el próximo año con inflación real y recibos anuales, y haz Backtest de años previos.",
       v3_title: "Búsqueda Rápida, Flujo Real y Nombres Inteligentes",
@@ -498,11 +498,11 @@
       tier_community_title: "Ottimizzazione Bollette di Comunità",
       tier_community_tag: "Upgrade annuale pianificato",
       tier_community_desc: "Un modesto incremento annuale pianificato con il lancio futuro di confronti comunitari delle bollette e ottimizzazioni dei pagamenti, opzionali e rispettose della privacy.",
-      demos_title: "Demo su YouTube Shorts",
-      demos_sub: "Guarda i nostri YouTube Shorts registrati con dati 100 % sintetici. I sottotitoli seguono automaticamente la tua lingua.",
+      demos_title: "Demo Video",
+      demos_sub: "Guarda le nostre demo registrate con dati 100 % sintetici — video HTML5 nativo senza tracker di terze parti. I sottotitoli seguono automaticamente la tua lingua.",
       v1_title: "Primo Import e Flusso di Cassa Istantaneo",
       v1_desc: "Sblocca PDF bancari con password offline, classifica gli esercenti una volta e visualizza il flusso reale in pochi secondi.",
-      v1_watch_short: "Guarda su YouTube Shorts ↗",
+      v1_watch_short: "Apri MP4 ↗",
       v2_title: "Previsione Budget Anno Prossimo e Panoramica Personalizzabile",
       v2_desc: "Fissa il Predittore da Ricerca Rapida, stima il budget con inflazione reale e spese annuali e verifica con il Backtest sull'anno scorso.",
       v3_title: "Ricerca Rapida, Flusso Reale e Nomi Aziende Intelligenti",
@@ -552,6 +552,14 @@
     return SUPPORTED.includes(navLang) ? navLang : "en";
   }
 
+  function syncVideoSubtitles(video, code) {
+    const tracks = video.textTracks;
+    if (!tracks) return;
+    for (let i = 0; i < tracks.length; i += 1) {
+      tracks[i].mode = tracks[i].language === code ? "showing" : "disabled";
+    }
+  }
+
   function applyLanguage(lang) {
     const code = SUPPORTED.includes(lang) ? lang : "en";
     const dict = TRANSLATIONS[code] || TRANSLATIONS.en;
@@ -562,11 +570,15 @@
       if (dict[key]) el.textContent = dict[key];
     });
 
-    // Sync any YouTube embeds to automatically enable subtitles in the selected site language
-    document.querySelectorAll("iframe[data-yt-id]").forEach((iframe) => {
-      const id = iframe.getAttribute("data-yt-id");
-      if (id) {
-        iframe.src = `https://www.youtube-nocookie.com/embed/${id}?cc_load_policy=1&cc_lang_pref=${code}&hl=${code}&rel=0`;
+    // Sync native HTML5 <video> WebVTT subtitle tracks live without reloading the video
+    document.querySelectorAll("video[data-demo-slug]").forEach((video) => {
+      video.dataset.activeLang = code;
+      syncVideoSubtitles(video, code);
+      if (!video.dataset.trackListenerAttached) {
+        video.dataset.trackListenerAttached = "1";
+        video.addEventListener("loadedmetadata", () => {
+          syncVideoSubtitles(video, video.dataset.activeLang || code);
+        });
       }
     });
 

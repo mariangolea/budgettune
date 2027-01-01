@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.400
+Banks email statements as password-protected PDFs — often using the last 6 digits of your ID (explained in the email).
+
+00:00:03.600 --> 00:00:08.500
+Tap the PDF attachment and open it directly in BudgetTune ('Just once' — resettable anytime in Vault).
+
+00:00:08.700 --> 00:00:30.400
+Unlock the PDF offline and check 'Remember password' to store it inside your AES-256 vault for automatic unlock next month.
+
+00:00:30.600 --> 00:00:37.900
+BudgetTune detects bank and account type locally — review parsed rows, or use Edit Columns / Ignore if a layout ever changes.
+
+00:00:38.100 --> 00:01:00.100
+Tap an uncategorized merchant (FreshMart Groceries) to categorize all its rows at once, save a reusable rule, and tap Apply Import.
+
+00:01:00.300 --> 00:01:04.800
+Instant True Net Cash Flow, monthly chart, and categorized spending — 100% offline with zero bank logins.

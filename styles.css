@@ -356,7 +356,7 @@ section {
   border-color: #ecd07b;
 }
 
-/* Video section (YouTube Shorts) */
+/* Video section (Native HTML5 Walkthroughs) */
 .video-section {
   background: var(--surface-tint);
   border-top: 1px solid var(--border);
@@ -389,12 +389,22 @@ section {
   background: linear-gradient(135deg, var(--emerald-dark), var(--emerald-mid));
 }
 
+.short-frame video,
 .short-frame iframe {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   border: 0;
+  object-fit: contain;
+  background: var(--emerald-dark);
+}
+
+video.demo-video::cue {
+  background-color: rgba(13, 59, 54, 0.9);
+  color: #ffffff;
+  font-size: 0.9rem;
+  line-height: 1.35;
 }
 
 .video-meta {
